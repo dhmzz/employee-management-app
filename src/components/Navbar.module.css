@@ -1,0 +1,118 @@
+/* Navbar Component Styles */
+
+:root {
+  --color-primary: #1a1a1a;
+  --color-secondary: #333333;
+  --color-surface: #ffffff;
+  --color-border: #e0e0e0;
+  --color-text: #1a1a1a;
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.07);
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.navbar {
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: var(--shadow-md);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbarContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  max-width: 100%;
+}
+
+.navbarBrand {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  letter-spacing: -0.5px;
+}
+
+.navbarMenu {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1;
+  justify-content: center;
+}
+
+.navbarLink {
+  padding: 0.625rem 1.25rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--color-text);
+  text-decoration: none;
+  border-radius: 6px;
+  transition: var(--transition);
+  position: relative;
+}
+
+.navbarLink:hover {
+  background: #f5f5f5;
+  color: var(--color-primary);
+}
+
+.navbarLinkActive {
+  background: var(--color-primary);
+  color: var(--color-surface);
+}
+
+.navbarLinkActive:hover {
+  background: var(--color-secondary);
+  color: var(--color-surface);
+}
+
+.logoutBtn {
+  background: var(--color-primary);
+  color: var(--color-surface);
+  border: none;
+  padding: 0.625rem 1.25rem;
+  border-radius: 6px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logoutBtn:hover {
+  background: var(--color-secondary);
+  transform: translateY(-1px);
+}
+
+.logoutIcon {
+  font-size: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbarContainer {
+    padding: 1rem;
+  }
+
+  .navbarBrand {
+    font-size: 1rem;
+  }
+
+  .navbarMenu {
+    gap: 0.25rem;
+  }
+
+  .navbarLink {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+  }
+
+  .logoutBtn {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+  }
+}
